@@ -75,5 +75,12 @@ export const sponsorConfig: SponsorConfig = {
 //			amount: "¥20",
 //			date: "2025-10-01",
 //		},
+
+		{
+			name: "匿名用户",
+			// avatar: "",
+			amount: "¥1",
+			date: "2026-12-08",
+		},
 	],
 };
