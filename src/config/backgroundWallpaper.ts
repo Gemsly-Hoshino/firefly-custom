@@ -79,13 +79,13 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			// 主页横幅主标题字体大小
 			titleSize: "4.5rem",
 			// 主页横幅副标题
-			subtitle: [
-				"In Reddened Chrysalis, I Once Rest",
-				"From Shattered Sky, I Free Fall",
-				"Amidst Silenced Stars, I Deep Sleep",
-				"Upon Lighted Fyrefly, I Soon Gaze",
-				"From Undreamt Night, I Thence Shine",
-				"In Finalized Morrow, I Full Bloom",
+		subtitle: [
+				"Didn't finish everything today, and that's okay.",
+				"Good enough is plenty for a Tuesday.",
+				"Messy progress is still progress.",
+				"No big plans, just taking it easy now.",
+				"Had a nice chat with the barista—felt good to connect.",
+				"Yesterday is done. Let's see what today brings.",
 			],
 			// 主页横幅副标题字体大小
 			subtitleSize: "1.5rem",
