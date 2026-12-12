@@ -16,17 +16,17 @@ const config = {
 	el: "#tcomment",
 	path: Astro.props.path,
 };
-const termsUrl = "https://docs.gemslyho.org/terms-of-services.html";
+const termsUrl = "https://docs.gemslyho.org/terms-of-use.html";
 const privacyUrl = "https://docs.gemslyho.org/privacy-policy.html";
 ---
 
 <div id="tcomment"></div>
-<p class="text-sm text-(--content-meta) ml-4">
-	提交评论即代表您同意我们的<a
+<p class="text-sm text-(--content-meta) ml-4 leading-relaxed">
+	发表评论需遵守<a
 		href={termsUrl}
 		target="_blank"
 		rel="noopener noreferrer"
-		class="text-(--primary) hover:underline">服务条款</a>和<a
+		class="text-(--primary) hover:underline">使用条款</a>与<a
 		href={privacyUrl}
 		target="_blank"
 		rel="noopener noreferrer"
