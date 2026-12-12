@@ -5,5 +5,9 @@ allowBuilds:
   workerd: true
 minimumReleaseAgeExclude:
   - rehype-code-group@2.0.1
+  - '@astrojs/cloudflare@15.0.0'
+  - '@astrojs/sitemap@3.7.8'
+  - '@astrojs/vite-plugin-astro@0.1.6'
+  - astro@7.5.1
 overrides:
   katex: "^0.19.1"
